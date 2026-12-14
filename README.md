@@ -5,7 +5,7 @@
 Sócio | Estratégia e Operações @ [Nusa Brands](https://nusabrands.com/)<br>
 Brasil · Remoto
 
-Responsável pela estratégia, pelo desenvolvimento comercial e pela operação da Nusa Brands, incluindo financeiro, processos, canais digitais e a gestão de conteúdo.
+Responsável pela estratégia, pelo desenvolvimento comercial e pela operação da Nusa Brands, incluindo financeiro, processos, canais e gestão.
 
 &nbsp;
 

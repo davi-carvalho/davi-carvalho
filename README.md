@@ -3,5 +3,7 @@
 ### Davi Carvalho
 
 Sócio | Estratégia e Operações @ [Nusa Brands](https://nusabrands.com/)<br>
+
 &nbsp;
+
 [LinkedIn](https://www.linkedin.com/in/davi-a-carvalho/) &nbsp;·&nbsp; [nusabrands.com](https://nusabrands.com/) &nbsp;·&nbsp; [davi@nusabrands.com](mailto:davi@nusabrands.com)
